@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090817">
+  <meta name="description" content="VYNZO brings chat, video calls, short videos, games and entertainment together in one place.">
+  <title>VYNZO — Connect • Chat • Watch • Play</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090817;--panel:#15122b;--purple:#8b5cf6;--pink:#ec4899;--text:#f8f7ff;--muted:#b9b4d1}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#35205e 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{padding:22px 0;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center;font-weight:850;font-size:1.35rem;letter-spacing:.08em}
+    .logo{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--purple),var(--pink));font-size:1.2rem;box-shadow:0 8px 30px #9b4dff55}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:.94rem}
+    .hero{padding:85px 0 75px;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+    .eyebrow{color:#d5b8ff;text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700}
+    h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.02;margin:16px 0}
+    .gradient{background:linear-gradient(90deg,#c4a5ff,#ff8ac8);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:610px;color:var(--muted);font-size:1.1rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .btn{padding:13px 20px;border-radius:13px;font-weight:750;display:inline-block}
+    .primary{background:linear-gradient(100deg,var(--purple),var(--pink));box-shadow:0 8px 26px #9b4dff44}
+    .secondary{border:1px solid #51456e;color:#e7ddff}
+    .mock{min-height:350px;border:1px solid #ffffff20;border-radius:30px;background:linear-gradient(145deg,#211744,#100e20);padding:28px;box-shadow:0 25px 80px #0008;position:relative;overflow:hidden}
+    .mock:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#b34dff44;filter:blur(55px);right:-50px;top:-40px}
+    .appmark{position:relative;margin:25px auto 18px;width:150px;height:150px;border-radius:34px;background:linear-gradient(145deg,#17122d,#080711);border:1px solid #ffffff25;display:grid;place-items:center;font-size:3.5rem;font-weight:950;color:#ff72dc;text-shadow:0 0 25px #b44dff}
+    .mock h2{text-align:center;margin:10px 0 2px;letter-spacing:.12em}.mock p{text-align:center;color:var(--muted);margin:0}
+    .chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:24px}.chip{font-size:.78rem;padding:7px 11px;border-radius:30px;background:#ffffff12;border:1px solid #ffffff18}
+    section{padding:58px 0}.section-title{text-align:center;font-size:2rem;margin:0 0 10px}.section-lead{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:650px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#191530,#100e20);border:1px solid #ffffff16;border-radius:20px;padding:23px}
+    .ico{font-size:1.8rem}.card h3{margin:10px 0 5px}.card p{color:var(--muted);margin:0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+    .aboutbox{border-radius:22px;padding:28px;background:#17132c;border:1px solid #ffffff18}
+    .aboutbox p{color:var(--muted)}
+    .contact{text-align:center;background:linear-gradient(120deg,#25164a,#18112c);border:1px solid #ffffff18;border-radius:26px;padding:40px 20px}
+    footer{padding:30px 0;color:var(--muted);font-size:.88rem;border-top:1px solid #ffffff14;margin-top:55px}
+    footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){nav{display:none}.hero,.about{grid-template-columns:1fr}.hero{padding:55px 0}.mock{min-height:310px}.grid{grid-template-columns:1fr}.section-title{text-align:left}.section-lead{text-align:left}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#"><span class="logo">V</span><span>VYNZO</span></a>
+    <nav><a href="#features">Features</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <div class="eyebrow">One app. More possibilities.</div>
+        <h1>Connect. Chat.<br><span class="gradient">Watch. Play.</span></h1>
+        <p class="lead">Welcome to VYNZO — an entertainment and social platform designed to bring communication, short videos, and gaming together in one convenient place.</p>
+        <div class="actions">
+          <a class="btn primary" href="#features">Explore VYNZO</a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="mock" aria-label="VYNZO app introduction">
+        <div class="appmark">V</div>
+        <h2>VYNZO</h2><p>Connect • Chat • Watch • Play</p>
+        <div class="chips"><span class="chip">Chat</span><span class="chip">Video calls</span><span class="chip">Reels</span><span class="chip">Games</span></div>
+      </div>
+    </section>
+
+    <section id="features" class="wrap">
+      <h2 class="section-title">Everything in one place</h2>
+      <p class="section-lead">Discover ways to connect with friends and enjoy entertainment inside VYNZO.</p>
+      <div class="grid">
+        <article class="card"><div class="ico">💬</div><h3>Chat & Connect</h3><p>Chat with other users and stay connected through communication features.</p></article>
+        <article class="card"><div class="ico">📹</div><h3>Video Calling</h3><p>Connect face-to-face with friends using the available video-calling features.</p></article>
+        <article class="card"><div class="ico">🎬</div><h3>Reels & Short Videos</h3><p>Explore short-form video content and entertaining moments.</p></article>
+        <article class="card"><div class="ico">🎮</div><h3>Games</h3><p>Discover games and enjoy interactive entertainment.</p></article>
+        <article class="card"><div class="ico">✨</div><h3>Entertainment</h3><p>Find multiple entertainment experiences together in one app.</p></article>
+        <article class="card"><div class="ico">👤</div><h3>User Accounts</h3><p>Create an account to access the features available to registered users.</p></article>
+      </div>
+    </section>
+
+    <section id="about" class="wrap about">
+      <div><div class="eyebrow">About the app</div><h2 class="section-title">Meet VYNZO</h2>
+        <p class="lead">VYNZO brings communication and entertainment together. Whether you want to chat, make video calls, watch short videos, or enjoy games, VYNZO offers multiple experiences in one app.</p>
+      </div>
+      <div class="aboutbox"><h3>Designed for simple discovery</h3><p>Explore the features available in the app. Feature availability may depend on your device, internet connection, and app version.</p></div>
+    </section>
+
+    <section id="contact" class="wrap">
+      <div class="contact"><div class="eyebrow">Need help?</div><h2 class="section-title">Contact VYNZO</h2>
+        <p class="section-lead">For support or questions about the app, email us.</p>
+        <a class="btn primary" href="mailto:rahulxylf@gmail.com">rahulxylf@gmail.com</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><div class="foot"><span>© <span id="year">2026</span> VYNZO. All rights reserved.</span><span>Connect • Chat • Watch • Play</span></div></footer>
+</body>
+</html>
